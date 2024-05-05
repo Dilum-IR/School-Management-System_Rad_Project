@@ -4,8 +4,8 @@
   "description": "Clothes Selling Web App",
   "main": "index.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js"
   },
   "author": "Hansima, Dilum, Malki, Shanika, Viruli",
   "license": "ISC",
